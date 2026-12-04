@@ -58,6 +58,7 @@ termdrop project_src/
 termdrop -a build.log
 termdrop -p 8080 -t 60 "lab report.docx"
 termdrop --no-token quick_share.txt
+---
 
 
 
